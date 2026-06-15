@@ -57,7 +57,12 @@ export const mockEdges: any[] = [
     target: 'llm-node',
     sourceHandle: 'source',
     targetHandle: 'target',
-    data: { _hovering: false, _connectedNodeIsHovering: false },
+    data: {
+      _hovering: false,
+      _connectedNodeIsHovering: false,
+      sourceType: BlockEnum.Start,
+      targetType: BlockEnum.LLM,
+    },
   },
   {
     id: 'edge-llm-end',
@@ -66,7 +71,12 @@ export const mockEdges: any[] = [
     target: 'end-node',
     sourceHandle: 'source',
     targetHandle: 'target',
-    data: { _hovering: false, _connectedNodeIsHovering: false },
+    data: {
+      _hovering: false,
+      _connectedNodeIsHovering: false,
+      sourceType: BlockEnum.LLM,
+      targetType: BlockEnum.End,
+    },
   },
 ]
 

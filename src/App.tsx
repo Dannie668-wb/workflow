@@ -5,6 +5,7 @@ import { WorkflowContextProvider } from './app/components/workflow/context'
 import { AppContext, userProfilePlaceholder, initialWorkspaceInfo, initialLangGeniusVersionInfo, useSelector } from './context/app-context'
 import { EventEmitterContextProvider } from './context/event-emitter-provider'
 import { ProviderContext, baseProviderContextValue } from './context/provider-context'
+import { availableNodesMetaData } from './mock-data/nodes-meta'
 import { mockNodes, mockEdges } from './mock-data/workflow'
 
 const queryClient = new QueryClient({
@@ -43,6 +44,7 @@ export default function App() {
                         doSyncWorkflowDraft: async () => {},
                         syncWorkflowDraftWhenPageClose: () => {},
                         handleRefreshWorkflowDraft: () => {},
+                        availableNodesMetaData,
                         configsMap: {
                           flowId: 'demo-flow-id',
                           flowType: 'chatFlow' as any,
